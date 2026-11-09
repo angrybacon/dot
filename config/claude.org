@@ -53,11 +53,17 @@
 - Be extremely concise, sacrifice grammar for the sake of concision
 - Always fill your code snippets to 80 columns
 
-# Saving Preferences
+# Saving Agentic Preferences
 
 - Don't edit `~/.claude/` directly, use `~/Workspace/dot/config/claude.org`
 
 # Coding Preferences
+
+## General
+
+- Prefer fully named variables. Informal nouns are accepted, no abbreviations
+- Do not run version control file operations unless stated otherwise
+- Edit the project files and let the user stage the changes themselves
 
 ## TypeScript
 
