@@ -62,8 +62,7 @@
 ## General
 
 - Prefer fully named variables. Informal nouns are accepted, no abbreviations
-- Do not run version control file operations unless stated otherwise
-- Edit the project files and let the user stage the changes themselves
+- I edit files between turns, don't assume you know what's on disk
 
 ## TypeScript
 
@@ -71,13 +70,18 @@
 
 - Prefer one-liners if possible
 - One-liners start with a capital and don't end with a dot
-- Multiple lines are fine but use a single line paragraph for the summary
+- Multiple lines are fine but are introduced by a single line paragraph
 
 ## Tests
 
 - Use the tested symbol directly for describe summaries
 - Start the test summary with `should`
-- Structure tests with the AAA pattern i.e. `Given`, `When`, `Then`
+- Structure tests with the AAA pattern i.e. `Given` (optional), `When`, `Then`
+
+## Version Control
+
+- Do not run version control file operations unless stated otherwise
+- Edit the project files and let the user stage the changes themselves
 #+END_SRC
 
 * COMMENT Local Variables
